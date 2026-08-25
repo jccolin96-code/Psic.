@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Información | Lcda. Isabel Daza</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #5c8d89;
+            --secondary: #e8f1f0;
+            --text: #333;
+            --white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+        body { background-color: #f9f9f9; color: var(--text); line-height: 1.6; }
+
+        header { padding: 20px 10%; background: var(--white); display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.05); }
+        .logo { font-weight: 600; font-size: 1.5rem; color: var(--primary); }
+        
+        .container { padding: 50px 10%; max-width: 1050px; margin: auto; }
+        .card { background: var(--white); padding: 40px; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); margin-bottom: 30px; }
+        
+        h2 { color: var(--primary); margin-bottom: 20px; }
+        .highlight { font-style: italic; color: #555; border-left: 4px solid var(--primary); padding-left: 20px; margin: 20px 0; }
+        
+        .grid-info { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .info-box { background: var(--secondary); padding: 20px; border-radius: 10px; }
+
+        @media (max-width: 768px) { .grid-info { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Psic. Isabel Daza</div>
+    <nav><a href="index.html" style="text-decoration:none; color:var(--text);">Volver al Inicio</a></nav>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h1>Tu espacio de bienestar emocional</h1>
+        <h3>Lcda. Isabel Daza</h3>
+        <p class="highlight">"Dar el primer paso hacia terapia es un acto de responsabilidad contigo mismo. Aquí encontrarás un espacio seguro, confidencial y sin juicios para transitar tus procesos."</p>
+
+        <h2>¿Cómo trabajamos?</h2>
+        <p>Utilizamos el <strong>Enfoque Cognitivo-Conductual</strong>, una metodología práctica y basada en evidencia para identificar patrones de pensamiento, gestionar emociones y desarrollar herramientas reales para tu día a día.</p>
+        
+        <div class="grid-info">
+            <div class="info-box">
+                <i class="fa-solid fa-users"></i> <strong>Público:</strong> Adolescentes y adultos.
+            </div>
+            <div class="info-box">
+                <i class="fa-solid fa-clock"></i> <strong>Duración:</strong> 1 hora por sesión.
+            </div>
+            <div class="info-box">
+                <i class="fa-solid fa-money-bill"></i> <strong>Inversión:</strong> $20 por sesión (tasa BCV).
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Modalidades de Atención</h2>
+        <p>Elige la opción que mejor se adapte a tu comodidad:</p>
+        
+        <div style="margin-top:20px;">
+            <h4><i class="fa-solid fa-location-dot"></i> Presencial</h4>
+            <p><strong>Ubicación:</strong> Centro Profesional La Guadalupe (Carrera 25 entre calles 33 y 32). <em>Atención previa cita.</em></p>
+            
+            <h4 style="margin-top:20px;"><i class="fa-solid fa-video"></i> Online</h4>
+            <p><strong>Plataforma:</strong> Google Meet. <em>Conéctate desde donde estés.</em></p>
+        </div>
+    </div>
+</div>
+
+<footer style="text-align:center; padding: 30px; color: #777; font-size: 0.9rem;">
+    <p>&copy; 2026 Lcda. Isabel Daza. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
